@@ -1,0 +1,23 @@
+# Assignment 1 — MERN Frontend Dashboard
+
+## Summary
+Responsive dashboard frontend built with React + Vite + Tailwind. Includes Login/Signup (react-hook-form + yup), Dashboard with cards + chart, Profile page fetching user details from API, Context API for state, and responsive design.
+
+## Run locally
+1. cd Code
+2. npm install
+3. npm run dev
+4. Open http://localhost:5173
+
+(Optional) Run local API:
+1. npm i -g json-server
+2. cd .. (where db.json is)
+3. json-server --watch db.json --port 4000
+4. Update fetch URLs to http://localhost:4000/ if using local API
+
+## Screenshots
+Add screenshots to `Screenshots/`:
+- screenshot-1-login.png
+- screenshot-2-dashboard-desktop.png
+- screenshot-3-dashboard-mobile.png
+- screenshot-4-profile.png
