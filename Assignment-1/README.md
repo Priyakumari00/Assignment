@@ -87,4 +87,12 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
 ---
 <img width="696" height="596" alt="Screenshot 2025-09-04 151419" src="https://github.com/user-attachments/assets/75da5727-7d03-49cc-a3db-9de11618620e" />
 
+---
+
+## 📜 License
+This project is licensed under the MIT License.
+
+---
+
+
 
