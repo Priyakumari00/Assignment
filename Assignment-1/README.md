@@ -28,7 +28,7 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
 
 ---
 ## 🔗 Live Demo
-👉 [View Project](https://your-dashboard-link.vercel.app/)  
+👉 [View Project](https://assignment-mern-n1st.vercel.app/auth)
 
 ---
 
