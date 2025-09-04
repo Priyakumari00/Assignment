@@ -66,7 +66,7 @@ View the live project here:
    <Card title="Total Users" value={42} subtitle="Updated Now" />
 
 ---
----
+
 **📸 Screenshot**
 
 <img width="725" height="555" alt="Screenshot 2025-09-03 193049" src="https://github.com/user-attachments/assets/7a867bdc-0eb1-415f-ada5-46414d99ca93" />
