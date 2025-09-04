@@ -17,7 +17,7 @@ The project is fully responsive and styled with Tailwind CSS for a modern look.
 
 ## 🔗 Live Demo
 View the live project here:  
-[Live Demo](https://your-reusable-components-link.vercel.app/)
+[Live Demo](assignment-mern-1i8y.vercel.app)
 
 ---
 
