@@ -1,19 +1,65 @@
-# Assignment 1 — MERN Frontend Dashboard
+# Assignment 1 – Frontend Development (Dashboard Application)
 
-## Summary
-Responsive dashboard frontend built with React + Vite + Tailwind. Includes Login/Signup (react-hook-form + yup), Dashboard with cards + chart, Profile page fetching user details from API, Context API for state, and responsive design.
+## 👩‍💻 Intern: Priya Kumari  
 
-## Run locally
-1. cd Code
-2. npm install
-3. npm run dev
-4. Open http://localhost:5173
+### 📌 Objective
+Build a responsive **Frontend Dashboard Application** using **React.js** with API integration and state management.
 
-(Optional) Run local API:
-1. npm i -g json-server
-2. cd .. (where db.json is)
-3. json-server --watch db.json --port 4000
-4. Update fetch URLs to http://localhost:4000/ if using local API
+---
+
+## 🚀 Features
+- 🔑 **Login / Signup Page** with form validation (React Hook Form + Yup).  
+- 📊 **Dashboard Page** with sidebar, top navbar, and data visualization widgets (Recharts).  
+- 👤 **User Profile Page** displaying details from **mock API** (JSONPlaceholder).  
+- 🌍 **API Integration** with Axios.  
+- ⚡ **State Management** using Context API.  
+- 📱 **Responsive Design** for desktop and mobile (Tailwind CSS).  
+
+---
+
+## 🛠️ Tech Stack
+- **React.js** (Vite)  
+- **React Router DOM** – navigation  
+- **Context API** – global state management  
+- **Axios** – API calls  
+- **React Hook Form + Yup** – form validation  
+- **Recharts** – data visualization  
+- **Tailwind CSS + PostCSS + Autoprefixer** – styling  
+
+---
+
+## 📂 Project Structure
+```plaintext
+/Intern_Name/
+  └── Assignment-1/
+        ├── README.md
+        ├── package.json
+        ├── vite.config.js
+        ├── postcss.config.js
+        ├── tailwind.config.js
+        ├── /public
+        └── /src
+             ├── index.css
+             ├── main.jsx
+             ├── App.jsx
+             ├── /assets
+             ├── /components
+             │     ├── Sidebar.jsx
+             │     ├── Navbar.jsx
+             │     └── Chart.jsx
+             ├── /context
+             │     └── AuthContext.jsx
+             └── /pages
+                   ├── LoginSignup.jsx
+                   ├── Dashboard.jsx
+                   └── Profile.jsx
+```
+##⚙️ Installation & Setup
+---
+1. Clone the repo
+   git clone https://github.com/your-username/assignment-1-dashboard.git
+   cd assignment-1
+
 
 ## Screenshots
 ---
