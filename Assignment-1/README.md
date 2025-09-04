@@ -17,7 +17,5 @@ Responsive dashboard frontend built with React + Vite + Tailwind. Includes Login
 
 ## Screenshots
 Add screenshots to `Screenshots/`:
-- screenshot-1-login.png
-- screenshot-2-dashboard-desktop.png
-- screenshot-3-dashboard-mobile.png
-- screenshot-4-profile.png
+
+<img width="1351" height="597" alt="Screenshot 2025-09-03 193034" src="https://github.com/user-attachments/assets/92421e16-e509-4013-8138-ead6462a4ef2" />
