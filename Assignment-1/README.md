@@ -27,6 +27,10 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
 - **Tailwind CSS + PostCSS + Autoprefixer** – styling  
 
 ---
+## 🔗 Live Demo
+👉 [View Project](https://your-dashboard-link.vercel.app/)  
+
+---
 
 ## 📂 Project Structure
 ```plaintext
@@ -54,11 +58,13 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
                    ├── Dashboard.jsx
                    └── Profile.jsx
 ```
-##⚙️ Installation & Setup
 ---
-1. Clone the repo
-   git clone https://github.com/your-username/assignment-1-dashboard.git
-   cd assignment-1
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Priyakumari00/Assignment_MERN.git
+   cd Assignment-1
 
 
 ## Screenshots
