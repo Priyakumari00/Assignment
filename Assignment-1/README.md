@@ -89,8 +89,7 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
 
 ---
 
-## 📜 License
-This project is licensed under the MIT License.
+💡 Made with ❤️ by **Priya Kumari**
 
 ---
 
