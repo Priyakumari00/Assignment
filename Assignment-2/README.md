@@ -17,7 +17,7 @@ The project is fully responsive and styled with Tailwind CSS for a modern look.
 
 ## 🔗 Live Demo
 View the live project here:  
-[Assignment-2 Live Demo](https://your-reusable-components-link.vercel.app/)
+[Live Demo](https://your-reusable-components-link.vercel.app/)
 
 ---
 
@@ -67,4 +67,16 @@ View the live project here:
 
 ---
 
+**📸 Screenshot**
+
+<img width="725" height="555" alt="Screenshot 2025-09-03 193049" src="https://github.com/user-attachments/assets/7a867bdc-0eb1-415f-ada5-46414d99ca93" />
+
+
+<img width="605" height="558" alt="Screenshot 2025-09-03 193107" src="https://github.com/user-attachments/assets/31ae174a-8d50-4bd0-889f-6b09e5c1e0f2" />
+
+---
+
+💡 Made with ❤️ by **Priya Kumari**
+
+---
 
