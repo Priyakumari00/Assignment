@@ -41,7 +41,7 @@ View the live project here:
    npm run dev
 
 ---
-##🛠 Components ##
+## 🛠 Components 
 
 1. **Button**
    ```bash
@@ -67,7 +67,7 @@ View the live project here:
 
 ---
 
-##📸 Screenshot ##
+## 📸 Screenshot 
 
 <img width="725" height="555" alt="Screenshot 2025-09-03 193049" src="https://github.com/user-attachments/assets/7a867bdc-0eb1-415f-ada5-46414d99ca93" />
 
