@@ -28,7 +28,7 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
 
 ---
 ## 🔗 Live Demo
-👉Deployed on [Vercel](https://vercel.com/)
+👉[View Project](https://assignment-mern-n1st.vercel.app/)
 ---
 
 ## 📂 Project Structure
