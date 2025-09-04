@@ -65,8 +65,19 @@ Build a responsive **Frontend Dashboard Application** using **React.js** with AP
    ```bash
    git clone https://github.com/Priyakumari00/Assignment_MERN.git
    cd Assignment-1
+   
+2. 1. **Install dependencies**
+   ```bash
+   npm install
 
+3. 1. **Install Tailwind CSS**
+   ```bash
+   npm install -D tailwindcss @tailwindcss/postcss autoprefixer
 
+4. **Run the project**
+   ```bash
+   npm run dev
+---
 ## Screenshots
 ---
 
